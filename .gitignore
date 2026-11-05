@@ -1,0 +1,7 @@
+/target/
+/artifacts/
+/logs/
+*.pdb
+*.dmp
+.DS_Store
+Thumbs.db
